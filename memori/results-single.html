@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Результат — Одиночна гра</title>
+  <link rel="stylesheet" href="results-single.css">
+</head>
+<body>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <img src="Star 2.png" alt="Логотип — зірочка" class="logo">
+      <span class="site-title">
+        Гра «Пам’ять»<br>
+        <p>Тренуйте пам’ять за 2 хвилини !</p>
+      </span>
+    </div>
+  </header>
+
+  <main id="main" class="page-main" role="main" tabindex="-1">
+    <section class="results" aria-labelledby="res-single">
+      <h2 id="res-single">Результати</h2>
+
+      <div class="result-card">
+        <p class="big">Рахунок: <strong>24</strong></p>
+        <p>Точність: <strong>85 %</strong></p>
+        <p>Час: <strong>01:42</strong></p>
+      </div>
+
+      <div class="game-controls">
+        <a class="btn" href="index.html">У меню</a>
+        <a class="btn ghost" href="single.html">Зіграти ще</a>
+      </div>
+    </section>
+  </main>
+
+   <footer class="footer">
+    <p>©2025 uipiir</p>
+  </footer>
+  <script>
+document.addEventListener("DOMContentLoaded", () => {
+  const data = JSON.parse(localStorage.getItem("memoryGameResults"));
+  if (data) {
+    document.querySelector(".result-card").innerHTML = `
+      <p class="big">Рахунок: <strong>${data.score}</strong></p>
+      <p>Точність: <strong>${data.accuracy} %</strong></p>
+      <p>Час: <strong>${data.time}</strong></p>
+    `;
+    localStorage.removeItem("memoryGameResults");
+  }
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Гра вдвох — Memory Game</title>
+  <link rel="stylesheet" href="double.css" />
+
+</head>
+<body>
+ 
+  <header class="site-header">
+    <div class="header-inner">
+      <img src="Star 2.png" alt="Memory Game Logo" class="logo" width="70" height="90"/>
+      <div class="site-title">
+        <h1><p style="font-size: 50px;">Гра «Пам’ять»</p></h1>
+      </div>
+    </div>
+  </header>
+
+  
+  <div class="game-container">
+
+
+    <div class="board" role="list" aria-label="Ігрове поле">
+    
+      <div class="card" role="listitem" aria-label="Картка 1"></div>
+      <div class="card" role="listitem" aria-label="Картка 2"></div>
+      <div class="card" role="listitem" aria-label="Картка 3"></div>
+      <div class="card" role="listitem" aria-label="Картка 4"></div>
+      <div class="card" role="listitem" aria-label="Картка 5"></div>
+      <div class="card" role="listitem" aria-label="Картка 6"></div>
+      <div class="card" role="listitem" aria-label="Картка 7"></div>
+      <div class="card" role="listitem" aria-label="Картка 8"></div>
+      <div class="card" role="listitem" aria-label="Картка 9"></div>
+      <div class="card" role="listitem" aria-label="Картка 10"></div>
+      <div class="card" role="listitem" aria-label="Картка 11"></div>
+      <div class="card" role="listitem" aria-label="Картка 12"></div>
+      <div class="card" role="listitem" aria-label="Картка 13"></div>
+      <div class="card" role="listitem" aria-label="Картка 14"></div>
+      <div class="card" role="listitem" aria-label="Картка 15"></div>
+      <div class="card" role="listitem" aria-label="Картка 16"></div>
+    </div>
+
+    
+    <aside class="sidebar" aria-label="Панель гравців">
+
+     
+      <a class="rules-link" href="rules.html?from=double">
+        <img src="rule.png" alt="Іконка правил">
+      </a>
+
+      <div class="player-box">
+        <div class="player-name">Гравець 1</div>
+        <div class="stat-row">
+          <div class="stat">
+            <div class="stat-label">Очки</div>
+            <div id="score1" class="stat-value">0</div>
+          </div>
+          <div class="stat">
+            <div class="stat-label">Точність</div>
+            <div id="acc1" class="stat-value">0%</div>
+          </div>
+        </div>
+      </div>
+
+    
+      <div class="timer-box" role="timer" aria-live="polite">
+        <div class="timer-label">Час</div>
+        <div id="timer" class="timer-value">00:00</div>
+      </div>
+
+    
+      <div class="player-box">
+        <div class="player-name">Гравець 2</div>
+        <div class="stat-row">
+          <div class="stat">
+            <div class="stat-label">Очки</div>
+            <div id="score2" class="stat-value">0</div>
+          </div>
+          <div class="stat">
+            <div class="stat-label">Точність</div>
+            <div id="acc2" class="stat-value">0%</div>
+          </div>
+        </div>
+      </div>
+
+    
+      <a class="end-button" href="results-double.html" role="button" aria-label="Завершити гру">
+        ЗАКІНЧИТИ ГРУ
+      </a>
+    </aside>
+
+  </div>
+  <script src="double.js"></script>
+
+</body>
+</html>

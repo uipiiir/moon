@@ -1,0 +1,226 @@
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Century Gothic", sans-serif;
+  background: linear-gradient(to bottom, #ffffff, #eac0fe);
+  color: #510f67;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.site-header {
+  text-align: center;
+  padding: 30px 0 10px;
+}
+
+.header-inner {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  height: 171px
+  width: 143px;
+}
+
+.site-title h1 {
+  font-size: 70px;
+  color: #510f67;
+}
+
+.site-title p {
+  font-size: 30px;
+  color: #510f67;
+}
+
+
+.page-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+}
+
+
+.main-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  margin-top: 40px;
+}
+
+.left-image img {
+  width: 500;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(81, 15, 103, 0.2);
+}
+
+
+.game-options {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.option {
+  width: 300px;
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(81, 15, 103, 0.15);
+  transition: transform 0.2s ease;
+}
+
+.option:hover {
+  transform: scale(1.03);
+}
+
+
+.option.single {
+  background: rgba(147, 255, 147, 0.35);
+  color: #234218;
+}
+
+
+.option.double {
+  background: rgb(255, 214, 158,0.35);
+  color: #7a3a00;
+}
+
+
+.option.custom {
+  background: rgb(203, 178, 255,0.5);
+  color: #510f67;
+}
+
+.option h2 {
+  font-size: 1.4rem;
+  margin-bottom: 8px;
+}
+
+.option p {
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+
+.start-btn {
+  display: inline-block;
+  background: #ffffff;
+  color: inherit;
+  font-weight: bold;
+  padding: 10px 25px;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: 0.2s ease;
+  border: 2px solid currentColor;
+}
+
+.start-btn:hover {
+  background: currentColor;
+  color: #fff;
+}
+
+
+.rules-preview {
+  background:rgb(0, 0, 0, 0);
+  text-align: left;
+  transform: translate( -275px, -80px)
+}
+
+.btn.ghost {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.2s ease;
+}
+
+.btn.ghost:hover {
+  opacity: 0.85;
+  transform: scale(1.03);
+}
+
+
+.site-footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+  color: #510f67;
+  opacity: 0.8;
+}
+
+.rules-page {
+  display: flex;
+  justify-content: center;     
+  align-items: center;        
+  flex: 1;
+  padding: 50px 0;
+}
+
+
+.rules-section {
+  max-width: 550px;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 20px;
+  padding: 40px;
+  color: #7E1111;
+  box-shadow: 0 0 25px rgba(126, 17, 17, 0.25);
+  text-align: center;
+}
+
+.rules-section h2 {
+  font-size: 38px;
+  margin-bottom: 25px;
+  color: #7E1111;
+}
+
+.rules-text p {
+  margin-bottom: 18px;
+  line-height: 1.6;
+  font-size: 19px;
+}
+
+.rules-buttons {
+  display: flex;
+  justify-content: center;
+  margin-top: 35px;
+}
+
+.back-btn {
+  background: #fff;
+  color: #7E1111;
+  border: 2px solid #7E1111;
+  border-radius: 12px;
+  padding: 12px 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.2s ease;
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  background: #7E1111;
+  color: #fff;
+  transform: scale(1.03);
+}
+

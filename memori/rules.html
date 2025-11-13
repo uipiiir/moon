@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Гра «Пам’ять» - Правила</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <img src="Star 2.png" alt="Memory Game Logo" class="logo" />
+      <div class="site-title">
+        <h1>Гра «Пам’ять»</h1>
+        <p>Тренуй пам’ять та змагайся з друзями!</p>
+      </div>
+    </div>
+  </header>
+
+
+  <main class="page-main rules-page">
+
+    <section class="rules-section">
+      <h2>ПРАВИЛА ГРИ</h2>
+
+      <div class="rules-text">
+        <p>🎯 Мета гри — знайти всі пари однакових карток, відкриваючи їх по дві за раз.</p>
+        <p>🧠 Гравець відкриває дві картки:<br>
+        – якщо вони збігаються — залишаються відкритими;<br>
+        – якщо ні — закриваються, і хід переходить іншому гравцю (або знову тобі, якщо ти граєш сам).</p>
+        <p>🏆 Перемагає той, хто знайде більше пар!</p>
+        <p>💡 У “Своїй грі” можна створювати власні картки — вибери зображення або тематику.</p>
+      </div>
+
+      <div class="rules-buttons">
+        <button class="btn back-btn" id="backBtn" type="button">Повернутися</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>©2025 uipiir</p>
+  </footer>
+
+
+
+  <script>
+    (function(){
+      const backBtn = document.getElementById('backBtn');
+      const params = new URLSearchParams(window.location.search);
+      const from = params.get('from');
+
+      function goBackSmart(){
+        if (from === 'single') { window.location.href = 'single.html'; return; }
+        if (from === 'double') { window.location.href = 'double.html'; return; }
+
+        const ref = document.referrer || '';
+        if (ref.includes('single.html')) { window.location.href = 'single.html'; return; }
+        if (ref.includes('double.html')) { window.location.href = 'double.html'; return; }
+
+        if (window.history.length > 1) {
+          window.history.back();
+          return;
+        }
+
+        window.location.href = 'index.html';
+      }
+
+      backBtn.addEventListener('click', goBackSmart);
+    })();
+  </script>
+
+</body>
+</html>

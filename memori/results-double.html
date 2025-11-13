@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Результат — Гра вдвох</title>
+<link rel="stylesheet" href="results-double.css">
+
+</head>
+<body>
+
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="На головну">
+        <img src="Star 2.png" alt="Логотип — зірочка" class="logo">
+        <span class="site-title">Гра «Пам’ять»<br> <p style="font-size: 0.5em;">Тренуйте пам’ять за 2 хвилини !</p></span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main" class="page-main" role="main" tabindex="-1">
+   <section class="results" aria-labelledby="res-double">
+  <h2 id="res-double">Гра завершена!</h2>
+
+  <div class="result-table">
+    <div class="row header">
+      <div>Гравець</div>
+      <div>Рахунок</div>
+      <div>Точність</div>
+      <div>Час</div>
+    </div>
+
+    <div class="row">
+      <div>Гравець 1</div>
+      <div><strong>18</strong></div>
+      <div>72%</div>
+      <div>01:05</div>
+    </div>
+
+    <div class="row">
+      <div>Гравець 2</div>
+      <div><strong>21</strong></div>
+      <div>80%</div>
+      <div>00:59</div>
+    </div>
+  </div>
+
+  <div class="game-controls">
+    <a class="btn" href="index.html">У меню</a>
+    <a class="btn ghost" href="double.html">Зіграти ще</a>
+  </div>
+</section>
+   <footer class="footer">
+    <p>©2025 uipiir</p>
+  </footer>
+  <script>
+document.addEventListener("DOMContentLoaded", () => {
+  const result = JSON.parse(localStorage.getItem("memoryGameDoubleResults"));
+
+  if(result){
+    // підставляємо значення в таблицю
+    const rows = document.querySelectorAll(".result-table .row");
+    
+    // Гравець 1
+    rows[1].children[1].textContent = result.score1;
+    rows[1].children[2].textContent = result.accuracy1 + "%";
+    rows[1].children[3].textContent = result.time;
+
+    // Гравець 2
+    rows[2].children[1].textContent = result.score2;
+    rows[2].children[2].textContent = result.accuracy2 + "%";
+    rows[2].children[3].textContent = result.time; // або окремий таймер для 2 гравця, якщо потрібно
+  }
+});
+</script>
+
+</body>
+</html>

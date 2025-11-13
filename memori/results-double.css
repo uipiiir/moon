@@ -1,0 +1,114 @@
+
+* {
+  box-sizing: border-box;
+ 
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  text-align: center;
+  background: linear-gradient(#ffffff, #efe0ff, #e2ccff, #d9b8ff);
+  color: #333;
+  display: flex;
+  font-family: "Century Gothic", "Segoe UI", Arial, sans-serif;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+
+
+
+.site-header {
+  padding: 15px;
+}
+
+.logo {
+  width: 40px;
+  margin-right: 6px;
+}
+
+.brand {
+  font-size: 36px;
+  font-weight: 700;
+  color: #6a1b9a;
+  text-decoration: none;
+}
+
+
+.results h2 {
+  font-size: 42px; 
+  font-weight: 800;
+  color: #1c8b2b;
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+
+.result-table {
+  width: 480px;
+  margin: 10px auto 25px;
+  text-align: left;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr 1fr;
+  background: #d9f0d9;
+  padding: 14px 18px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  font-size: 18px;
+  align-items: center;
+}
+
+.row.header {
+  background: transparent;
+  font-weight: 700;
+  color: #444;
+}
+
+.game-controls {
+  margin-top: 5px;
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+}
+
+.btn {
+  padding: 12px 28px;
+  font-size: 18px;
+  border-radius: 9px;
+  background: #ff9e9e;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  color: #6a1b1b;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.btn.ghost {
+  background: #c6e9c6;
+  color: #1c5b1c;
+}
+
+
+.site-footer {
+  margin-top: 40px;
+  padding: 10px;
+  font-size: 12px;
+  color: #7a7a7a;
+}
+.results {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+}
